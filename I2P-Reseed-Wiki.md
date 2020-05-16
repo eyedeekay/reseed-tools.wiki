@@ -5,32 +5,32 @@ General Reseed Guides
 
 ### Running Services
 
- * [Reseed guide for Self-Signed Certificates]()
- * [Reseed guide for a pre-existing Certificate]()
+ * [Reseed guide for Self-Signed Certificates](self-signed)
+ * [Reseed guide for a pre-existing Certificate](certificate)
 
 ### Bootstrap a router
 
- * [Manual reseed guide]()
- * [Reseeding with a Proxy]()
- * [Generating a reseed bundle for a friend]()
+ * [Manual reseed guide](manual)
+ * [Reseeding with a Proxy](proxy)
+ * [Generating a reseed bundle for a friend](helpout)
 
 Reseed Guides by Platform
 -------------------------
 
 ### Running Services
 
- * [Reseed guide for nginx/Let's Encrypt users]()
- * [Reseed guide for Apache2/Let's Encrypt users]()
- * [Reseed guide for OnionV3 services with HTTPS for authentication]()
+ * [Reseed guide for nginx/Let's Encrypt users](nginx)
+ * [Reseed guide for Apache2/Let's Encrypt users](apache)
+ * [Reseed guide for OnionV3 services with HTTPS for authentication](onion)
 
 ### Bootstrap a router
 
- * [Reseeding over Tor]()
- * [Adding a new reseed to your router locally for testing]()
+ * [Reseeding over Tor](tor)
+ * [Adding a new reseed to your router locally for testing](testing)
 
 Participating in the Wiki
 -------------------------
 
- * [Guidelines for Participants]()
- * [Periodically exporting this wiki locally]()
- * [Adding pages from this wiki to I2P MediaWiki]()
+ * [Guidelines for Participants](rules)
+ * [Periodically exporting this wiki locally](export)
+ * [Adding pages from this wiki to I2P MediaWiki](wiki)
