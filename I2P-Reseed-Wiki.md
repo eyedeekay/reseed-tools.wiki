@@ -5,28 +5,28 @@ General Reseed Guides
 
 ### Running Services
 
- * [Reseed guide for Self-Signed Certificates](self-signed)
- * [Reseed guide for a pre-existing Certificate](certificate)
+ * [Reseed guide for Self-Signed Certificates](Self-Signed-Reseed)
+ * [Reseed guide for a pre-existing Certificate](Reseed-with-an-Existing-Certificate)
 
 ### Bootstrap a router
 
- * [Manual reseed guide](manual)
- * [Reseeding with a Proxy](proxy)
- * [Generating a reseed bundle for a friend](helpout)
+ * [Manual reseed guide](Reseeding-from-a-File)
+ * [Reseeding with a Proxy](Reseeding-with-a-Proxy)
+ * [Generating a reseed bundle for a friend](Help-a-Friend-Reseed)
 
 Reseed Guides by Platform
 -------------------------
 
 ### Running Services
 
- * [Reseed guide for nginx/Let's Encrypt users](nginx)
- * [Reseed guide for Apache2/Let's Encrypt users](apache)
- * [Reseed guide for OnionV3 services with HTTPS for authentication](onion)
+ * [Reseed guide for nginx/Let's Encrypt users](Reseed-for-nginx-docker-and-certbot)
+ * [Reseed guide for Apache2/Let's Encrypt users](Reseed-for-Apache2-docker-and-certbot)
+ * [Reseed guide for OnionV3 services with HTTPS for authentication](Reseed-for-OnionV3+HTTPS)
 
 ### Bootstrap a router
 
- * [Reseeding over Tor](tor)
- * [Adding a new reseed to your router locally for testing](testing)
+ * [Reseeding over Tor](Reseed-over-Tor-Proxy)
+ * [Adding a new reseed to your router locally for testing](Test-a-new-Reseed)
 
 Participating in the Wiki
 -------------------------
