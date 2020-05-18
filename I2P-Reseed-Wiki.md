@@ -36,5 +36,6 @@ Participating in the Wiki
 -------------------------
 
  * [Guidelines for Participants](rules)
+ * [Universal Guides/Reusable Parts](Universal-Guides-and-Re-Usable-Parts)
  * [Periodically exporting this wiki locally](export)
  * [Adding pages from this wiki to I2P MediaWiki](wiki)
