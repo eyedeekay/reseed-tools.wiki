@@ -15,4 +15,4 @@ A reseed server is an important service to the I2P network, so it does require a
 How do I get started?
 =====================
 
-First, set up an I2P Router on a server you own. Then, head over to [the guides page](), and choose the guide appropriate for your server software.
+First, set up an I2P Router on a server you own. Then, head over to [the guides page](I2P-Reseed-Wiki), and choose the guide appropriate for your server software.
