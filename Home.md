@@ -1,4 +1,4 @@
-Welcome to the wiki for the standalone I2P reseed server written in Go and also for information about reseeds, reseed hosting, using reseed bundles, and alternative reseeding software.
+Welcome to the development wiki for the standalone I2P reseed server written in Go and also for information about reseeds, reseed hosting, using reseed bundles, and alternative reseeding software. Things on this wiki should be regarded as "Working copies," and when they are ready, they should be upstreamed to [wiki.i2p-projekt.i2p](http://wiki.i2p-projekt.i2p).
 
 What is a Reseed? Why do I need one?
 ====================================
