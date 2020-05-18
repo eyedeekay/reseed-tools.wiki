@@ -8,9 +8,13 @@ If a reseed has failed, your I2P router will show an error in the sidebar on [ht
 
 Visit [http://127.0.0.1:7657/configreseed](http://127.0.0.1:7657/configreseed) in your browser and scroll to the bottom. You should see a large box titled "Reseed Configuration" and a number of text boxes and radio buttons.
 
+![Regular Reseed](https://raw.githubusercontent.com/eyedeekay/reseed/master/reseedconfig-0.png)
+
  * Find the text box labeled 'HTTPS Proxy Host' and change the value to ```127.0.0.1``` or your preferred proxy host.
  * Find the text box labeled 'HTTPS Proxy Port' and change the value to ```9050``` or your preferred proxy address.
- * Find the radio button labeled 'SOCKS5 Proxy' and click it to activate it. If you are using a web proxy, use HTTP or HTTPS instead as appropriete.
+ * Find the radio button labeled 'SOCKS5 Proxy' and click it to activate it. If you are using a web proxy, use HTTP or HTTPS instead as appropriate.
+
+![Reseed with Tor](https://raw.githubusercontent.com/eyedeekay/reseed/master/reseedconfig-1.png)
 
 ## Reseed again
 
