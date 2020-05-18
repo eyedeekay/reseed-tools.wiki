@@ -26,6 +26,8 @@ Reseed Guides by Platform
  * [Reseed guide for nginx/Let's Encrypt users](Reseed-for-nginx-docker-and-certbot)
  * [Reseed guide for Apache2/Let's Encrypt users](Reseed-for-Apache2-docker-and-certbot)
  * [Reseed guide for OnionV3 services with HTTPS for authentication](Reseed-for-OnionV3+HTTPS)
+ * External: [Phong's Cloudflare Guide](https://homepage.np-tokumei.net/post/notes-i2p-reseed-over-cloudflare/)
+ * External: [Phong's IPFS/Cloud Guide](https://homepage.np-tokumei.net/post/notes-censorship-resistant-i2p-reseeding/)
 
 ### Bootstrap a router
 
