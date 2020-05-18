@@ -1,4 +1,4 @@
-Github wikis are themselves git repositories. It is strongly advised that github not be relied upon as the only source for this information, and that you clone this wiki or otherwise export it from Github into your preferred format..
+Github wikis are themselves git repositories. It is strongly advised that github not be relied upon as the only source for this information, and that you clone this wiki or otherwise export it from Github into your preferred format. Many of the reseed guides rely on the docker image of this repository, which you can build yourself via the Dockerfile in this repository, or pull from the [Docker Hub](https://hub.docker.com/r/eyedeekay/reseed).
 
 General Reseed Guides
 ---------------------
