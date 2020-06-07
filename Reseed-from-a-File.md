@@ -3,9 +3,9 @@ It is possible for a user with a working I2P connection to help a blocked router
 Generating a Reseed Bundle
 --------------------------
 
-![Create a Reseed Zip]()
+![Create a Reseed Zip](https://raw.githubusercontent.com/eyedeekay/reseed/master/createreseed.png)
 
 Performing a Reseed from File
 -----------------------------
 
-![Reseed from a Zip File]()
+![Reseed from a Zip File](https://raw.githubusercontent.com/eyedeekay/reseed/master/filereseed.png)
