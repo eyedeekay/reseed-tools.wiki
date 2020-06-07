@@ -7,21 +7,21 @@ Generating a Reseed Bundle
 
 To create a reseed bundle for others to use, go to the [Reseed configuration page](http://127.0.0.1:7657/configreseed). You will see a section that looks like this. Click the button indicated by the red circle.
 
-![Create a Reseed Zip](/images/reseed/createreseed.png)
+![Create a Reseed Zip](images/reseed/createreseed.png)
 
 Now that you've clicked the button, a zip will be generated containing enough information to bootstrap a new I2P router. Download it and transfer it to the computer with the new, un-bootstrapped I2P router.
 
-![Downloads a Reseed Zip](/images/reseed/dlreseed.png)
+![Downloads a Reseed Zip](images/reseed/dlreseed.png)
 
 Performing a Reseed from File
 -----------------------------
 
 Obtain an i2preseed.zip file from a friend with an I2P router that is already running, or from a trusted source somewhere on the internet, and visit the [Reseed Configuration page](http://127.0.0.1:7657/configreseed). Click the button that says "Select zip or su3 file" and navigate to that file.
 
-![Select a Reseed Zip](/images/reseed/ulreseed.png)
+![Select a Reseed Zip](images/reseed/ulreseed.png)
 
 When you select your reseed file, click the "Reseed from File" button.
 
-![Reseed from a Zip File](/images/reseed/filereseed.png)
+![Reseed from a Zip File](images/reseed/filereseed.png)
 
 You're done! Your router will now bootstrap using the zip file, and you will be ready to join the I2P network.
