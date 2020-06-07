@@ -22,6 +22,6 @@ Obtain an i2preseed.zip file from a friend with an I2P router that is already ru
 
 When you select your reseed file, click the "Reseed from File" button.
 
-![Reseed from a Zip File](https://raw.githubusercontent.com/eyedeekay/reseed/master/filereseed.png
+![Reseed from a Zip File](https://raw.githubusercontent.com/eyedeekay/reseed/master/filereseed.png)
 
 You're done! Your router will now bootstrap using the zip file, and you will be ready to join the I2P network.
